@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Befruits — surcharges de style (PaperMod)
+   Remplacez les variables ci-dessous par les valeurs exactes de befruits.ch
+   ========================================================================== */
+
+:root{
+  /* Couleurs (à remplacer) */
+  --bf-primary: #1f7a3a;      /* ex: vert */
+  --bf-primary-2: #145c2b;    /* ex: vert foncé */
+  --bf-accent: #f2b705;       /* ex: jaune/orange */
+  --bf-text: #1a1a1a;
+  --bf-muted: #6b7280;
+  --bf-bg: #ffffff;
+
+  /* Typo (à remplacer si besoin) */
+  --bf-font: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+/* Typographie globale */
+body{
+  font-family: var(--bf-font);
+  color: var(--bf-text);
+  background: var(--bf-bg);
+}
+
+/* Liens */
+a{ color: var(--bf-primary); }
+a:hover{ color: var(--bf-primary-2); }
+
+/* Boutons (PaperMod) */
+.button, .btn, a.btn{
+  background: var(--bf-primary);
+  border-color: var(--bf-primary);
+  color: #fff !important;
+}
+.button:hover, .btn:hover, a.btn:hover{
+  background: var(--bf-primary-2);
+  border-color: var(--bf-primary-2);
+}
+
+/* Titres */
+h1,h2,h3{
+  letter-spacing: -0.01em;
+}
+h2{ margin-top: 1.6rem; }
+
+/* Blocs pédagogiques */
+.callout{
+  border: 1px solid rgba(0,0,0,.08);
+  border-left: 6px solid var(--bf-primary);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 18px 0;
+  background: rgba(0,0,0,.02);
+}
+.callout-note{ border-left-color: var(--bf-primary); }
+.callout-tip{ border-left-color: var(--bf-accent); }
+.callout-warn{ border-left-color: #d97706; } /* à adapter */

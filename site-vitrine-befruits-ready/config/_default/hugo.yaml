@@ -1,0 +1,45 @@
+baseURL: "/"
+title: "Site vitrine"
+languageCode: "fr"
+defaultContentLanguage: "fr"
+theme: "PaperMod"
+
+params:
+  ShowReadingTime: false
+  ShowBreadCrumbs: true
+  ShowPostNavLinks: false
+  ShowCodeCopyButtons: true
+  disableThemeToggle: true
+  defaultTheme: light
+  label:
+    text: "Site vitrine"
+  assets:
+    disableHLJS: true
+  # Active une feuille CSS custom (PaperMod charge automatiquement assets/css/extended/*.css)
+  # On utilise extended pour surcharger proprement.
+
+menu:
+  main:
+    - name: Accueil
+      url: /
+      weight: 1
+    - name: À propos
+      url: /about/
+      weight: 2
+    - name: Services
+      url: /services/
+      weight: 3
+    - name: Méthodologie
+      url: /method/
+      weight: 4
+    - name: Ressources
+      url: /resources/
+      weight: 5
+    - name: Contact
+      url: /contact/
+      weight: 6
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
